@@ -2,7 +2,7 @@
 
 // Keep this key to preserve products, artisans, and inquiries saved by the earlier version.
 (function (app) {
-  const STORAGE_KEY = "likhaloka-demo-v2";
+  const STORAGE_KEY = "likhaloka-demo-v4";
   let storageAvailable = true;
 
   function readData() {
