@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Discover the crafts and artisans of Iloilo, and the stories behind them."
+    />
+    <title>Home — LikhaLoka</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/products.css" />
+    <link rel="stylesheet" href="css/artisans.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/admin.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script src="js/sample-data.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+    <script src="js/artisans.js" defer></script>
+    <script src="js/inquiries.js" defer></script>
+    <script src="js/account.js" defer></script>
+    <script src="js/pages.js" defer></script>
+    <script src="js/admin.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body data-page="home">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="announcement">
+      Filipino creativity, thoughtfully discovered.
+    </div>
+    <header class="header">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark" aria-hidden="true">▧</span> LikhaLoka<span
+          class="brand-dot"
+          >.</span
+        ></a
+      ><button
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="navigation"
+      >
+        Menu ☰
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="products.html">Discover</a><a href="artisans.html">Artisans</a
+        ><a href="about.html">Our story</a><a href="contact.html">Contact</a
+        ><a id="account-link" href="account.html">Sign in</a
+        ><a class="nav-search" href="products.html">Search crafts</a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Made by hand. Rooted in culture.</span>
+          <h1>Local hands.<br />Lasting stories.</h1>
+          <p>
+            Discover Filipino crafts and the people who make them. Find beauty
+            in the details, and a story in every piece.
+          </p>
+          <div class="actions">
+            <a class="button" href="products.html">Explore crafts</a
+            ><a href="artisans.html">Meet the makers</a>
+          </div>
+        </div>
+      </section>
+      <div class="wrap">
+        <div class="category-strip">
+          <span class="eyebrow">Explore by craft</span
+          ><a href="products.html?category=Textiles">Textiles</a
+          ><a href="products.html?category=Pottery">Pottery</a
+          ><a href="products.html?category=Woven%20goods">Woven goods</a>
+        </div>
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">The craft collection</span>
+              <h2>Everyday pieces.<br />Extraordinary hands.</h2>
+            </div>
+            <a href="products.html">View all crafts</a>
+          </div>
+          <div class="grid"></div>
+        </section>
+        <section class="story-band">
+          <div>
+            <span class="eyebrow">People behind the pieces</span>
+            <h2>Behind every craft<br />is a maker.</h2>
+            <p>
+              Meet the people, explore their process, and discover the stories
+              woven into their work.
+            </p>
+            <a class="button" href="artisans.html">Discover their stories</a>
+          </div>
+        </section>
+        <section class="values">
+          <div>
+            <h3>Discover with intention</h3>
+            <p>Browse by craft and find pieces that speak to you.</p>
+          </div>
+          <div>
+            <h3>Get to know the maker</h3>
+            <p>See the people and process behind the work.</p>
+          </div>
+          <div>
+            <h3>Start a conversation</h3>
+            <p>Ask about a piece, its materials, or the story behind it.</p>
+          </div>
+        </section>
+        <div class="section small">
+          A student project celebrating the crafts and makers of Iloilo. Maker
+          profiles are based on public reports and link to their sources.
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div>
+        <a class="brand" href="index.html">LikhaLoka.</a>
+        <p>Local hands. Lasting stories.</p>
+      </div>
+      <div>
+        <a href="products.html">Discover crafts</a
+        ><a href="artisans.html">Meet the makers</a
+        ><a href="about.html">Our story</a
+        ><a href="contact.html">Get in touch</a
+        ><a href="admin.html">Admin demo</a>
+      </div>
+      <p class="disclaimer">
+        A student project celebrating the artisans of Iloilo.<br />Inquiries
+        stay in this browser. No messages are sent.
+      </p>
+    </footer>
+    <dialog id="dialog">
+      <div class="dialog-head">
+        <h2 id="dialog-title"></h2>
+        <button class="plain" id="close-dialog" aria-label="Close dialog">
+          ✕
+        </button>
+      </div>
+      <div id="dialog-content"></div>
+    </dialog>
+    <div id="notice" role="status" aria-live="polite"></div>
+  </body>
+</html>

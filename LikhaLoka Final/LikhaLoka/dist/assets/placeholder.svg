@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" role="img" aria-label="Photo coming soon">
+  <rect width="500" height="400" fill="#f3ebe4"/>
+  <g stroke="#d9c6b8" stroke-width="10">
+    <path d="M0 80H500M0 160H500M0 240H500M0 320H500"/>
+    <path d="M100 0V400M200 0V400M300 0V400M400 0V400" stroke="#e6d8cd"/>
+  </g>
+  <text x="250" y="212" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#7a6458">Photo coming soon</text>
+</svg>
